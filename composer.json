@@ -1,0 +1,37 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "karjah/laravel-activity-log",
+    "description": "Simple way to log activities in Laravel.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "framework", "logging"],
+    "homepage": "",
+    "support": {
+        "issues": "https://github.com/karjah/laravel-activity-log/issues",
+        "source": "https://github.com/karjah/laravel-activity-log"
+    },
+    "authors": [{
+            "name": "karjah",
+            "role": "Maintainer",
+            "homepage": "https://github.com/karjah"
+    }],
+    "require": {
+        "php": "^8.4",
+        "laravel/framework": "^12.0|^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Karjah\\ActivityLog\\": "src/"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Karjah\\ActivityLog\\ActivityLogServiceProvider"
+            ]
+        }
+    }
+}
